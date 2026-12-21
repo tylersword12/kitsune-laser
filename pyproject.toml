@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kitsune-laser"
+version = "0.2.0"
+description = "LightBurn-style controller for GRBL diode lasers with an advanced camera system"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "PySide6>=6.6",
+  "opencv-contrib-python>=4.8",
+  "numpy>=1.24",
+  "pyserial>=3.5",
+  "svgelements>=1.9",
+  "ezdxf>=1.1",
+  "pyclipper>=1.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+kitsune = "kitsune.app:main"
+
+[tool.setuptools.packages.find]
+include = ["kitsune*"]
+
+[tool.setuptools.package-data]
+kitsune = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

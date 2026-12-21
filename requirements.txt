@@ -1,0 +1,8 @@
+PySide6>=6.6
+opencv-contrib-python>=4.8
+numpy>=1.24
+pyserial>=3.5
+svgelements>=1.9
+ezdxf>=1.1
+pyclipper>=1.3
+pytest>=7  # only for running the tests

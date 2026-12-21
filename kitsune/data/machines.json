@@ -1,0 +1,1007 @@
+{
+ "version": 1,
+ "updated": "2026-12-20",
+ "notes": "Specs from manufacturer pages (see 'source'). Bed size, S max and speeds are re-read from the machine ($130/$131/$30/$110/$111) by Auto-detect.",
+ "laser_heads": {
+  "foxalien-20w": {
+   "name": "FoxAlien 20W module (5–5.5W optical)",
+   "electrical_w": 20,
+   "optical_w": 5.5,
+   "wavelength_nm": 445,
+   "focus_mm": 30,
+   "source": "https://www.foxalien.com/products/foxalien-20w-fixed-focus-blue-laser-module-kit"
+  },
+  "foxalien-40w-v2": {
+   "name": "FoxAlien 40W module V2 (10W optical)",
+   "electrical_w": 40,
+   "optical_w": 10,
+   "wavelength_nm": 445,
+   "focus_mm": 40,
+   "source": "https://www.foxalien.com/products/foxalien-40w-fixed-focus-blue-laser-module-kit"
+  },
+  "foxalien-80w": {
+   "name": "FoxAlien 80W module (20W optical)",
+   "electrical_w": 80,
+   "optical_w": 20,
+   "wavelength_nm": 445,
+   "focus_mm": 40,
+   "source": "https://www.foxalien.com/products/foxalien-80w-fixed-focus-blue-laser-module-kit-optical-output-20w"
+  },
+  "foxalien-fa-op10w": {
+   "name": "FoxAlien FA-OP10W (10W optical, new model)",
+   "optical_w": 10,
+   "wavelength_nm": 445,
+   "source": "https://www.foxalien.com/collections/laser-engraver"
+  },
+  "foxalien-fa-op20w": {
+   "name": "FoxAlien FA-OP20W (20W optical, new model)",
+   "optical_w": 20,
+   "wavelength_nm": 445,
+   "source": "https://www.foxalien.com/collections/laser-engraver"
+  },
+  "xtool-d1pro-5w": {
+   "name": "D1 Pro 5W",
+   "optical_w": 5,
+   "wavelength_nm": 455,
+   "source": "https://xtool.zendesk.com/hc/en-us/articles/14109952045463-D1-Pro-Product-Introduction",
+   "bed": [
+    430,
+    400
+   ]
+  },
+  "xtool-d1pro-10w": {
+   "name": "D1 Pro 10W",
+   "optical_w": 10,
+   "wavelength_nm": 455,
+   "source": "https://de.xtool.com/products/xtool-d1-pro-blau-und-ir-laser-kit",
+   "bed": [
+    430,
+    400
+   ]
+  },
+  "xtool-d1pro-20w": {
+   "name": "D1 Pro 20W",
+   "optical_w": 20,
+   "wavelength_nm": 455,
+   "source": "https://de.xtool.com/products/xtool-d1-pro-blau-und-ir-laser-kit",
+   "bed": [
+    430,
+    390
+   ]
+  },
+  "xtool-d1pro-40w": {
+   "name": "D1 Pro 40W",
+   "optical_w": 40,
+   "wavelength_nm": 455,
+   "source": "https://www.xtool.com/collections/all/products/40w-laser-module-for-d1-pro",
+   "bed": [
+    430,
+    348
+   ]
+  },
+  "ortur-lu2-10a": {
+   "name": "LU2-10A 10W",
+   "optical_w": 10,
+   "wavelength_nm": 455,
+   "source": "https://ortur.net/pages/support-olm3",
+   "bed": [
+    400,
+    400
+   ]
+  },
+  "ortur-lu3-20a": {
+   "name": "LU3-20A 20W",
+   "optical_w": 20,
+   "wavelength_nm": 455,
+   "source": "https://www.thephonograph.net/ortur-laser-master-3-review/",
+   "bed": [
+    400,
+    380
+   ]
+  },
+  "falcon2-22w": {
+   "name": "Falcon2 22W",
+   "optical_w": 22,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "falcon2-40w": {
+   "name": "Falcon2 40W",
+   "optical_w": 40,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "falcon2-60w": {
+   "name": "Falcon2 60W",
+   "optical_w": 60,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "falcon-a1pro-20w": {
+   "name": "A1 Pro 20W",
+   "optical_w": 20,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "s30u-11w": {
+   "name": "S30 Ultra 11W",
+   "optical_w": 11,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "s30u-22w": {
+   "name": "S30 Ultra 22W",
+   "optical_w": 22,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "s30u-33w": {
+   "name": "S30 Ultra 33W",
+   "optical_w": 33,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "a40pv2": {
+   "name": "A40 Pro V2 (switchable 24W/48W modes)",
+   "optical_w": 24,
+   "wavelength_nm": 455,
+   "source": "",
+   "notes": "Manufacturer rates the head as switchable 48W/24W."
+  },
+  "ts2-10w": {
+   "name": "TS2 10W (auto-focus)",
+   "optical_w": 10,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "ts2-20w": {
+   "name": "TS2 20W",
+   "optical_w": 20,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "ts2-40w": {
+   "name": "TS2 40W",
+   "optical_w": 40,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "ray5-5w": {
+   "name": "Ray5 5W",
+   "optical_w": 5,
+   "wavelength_nm": 455,
+   "source": "",
+   "bed": [
+    400,
+    400
+   ]
+  },
+  "ray5-10w": {
+   "name": "Ray5 10W",
+   "optical_w": 10,
+   "wavelength_nm": 455,
+   "source": "",
+   "bed": [
+    400,
+    400
+   ]
+  },
+  "ray5-20w": {
+   "name": "Ray5 20W",
+   "optical_w": 20,
+   "wavelength_nm": 455,
+   "source": "",
+   "bed": [
+    400,
+    365
+   ]
+  },
+  "phecda-10w": {
+   "name": "Phecda 10W",
+   "optical_w": 10,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "phecda-20w": {
+   "name": "Phecda 20W",
+   "optical_w": 20,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "ray-20w": {
+   "name": "Ray 20W",
+   "optical_w": 20,
+   "wavelength_nm": 455,
+   "source": ""
+  },
+  "ray-40w": {
+   "name": "Ray 40W",
+   "optical_w": 40,
+   "wavelength_nm": 455,
+   "source": ""
+  }
+ },
+ "machines": [
+  {
+   "id": "foxalien-le-4040",
+   "brand": "FoxAlien",
+   "model": "LE-4040",
+   "type": "laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w"
+   ],
+   "default_head": "foxalien-20w",
+   "notes": "Original LE-4040 shipped with a ~5W-optical (5000 mW) head.",
+   "source": "https://www.foxalien.com/products/foxalien-laser-engraving-machine-le-4040-5000mw-laser"
+  },
+  {
+   "id": "foxalien-le-4040-pro",
+   "brand": "FoxAlien",
+   "model": "LE-4040 Pro",
+   "type": "laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2"
+   ],
+   "default_head": "foxalien-20w",
+   "notes": "",
+   "source": "https://www.foxalien.com/products/foxalien-laser-engraving-machine-le-4040-pro-20w-laser"
+  },
+  {
+   "id": "foxalien-reizer",
+   "brand": "FoxAlien",
+   "model": "Reizer",
+   "type": "laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 20000,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w"
+   ],
+   "default_head": "foxalien-20w",
+   "notes": "32-bit board, dual Y motors.",
+   "source": "https://www.foxalien.com/products/foxalien-reizer-20w-laser-engraver-1"
+  },
+  {
+   "id": "foxalien-reizer-pro",
+   "brand": "FoxAlien",
+   "model": "Reizer Pro 40W",
+   "type": "laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 20000,
+   "heads": [
+    "foxalien-40w-v2",
+    "foxalien-80w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "Ships with the 40W (10W optical) head.",
+   "source": "https://www.foxalien.com/products/foxalien-reizer-40w-laser-engraver"
+  },
+  {
+   "id": "foxalien-reizer-mega",
+   "brand": "FoxAlien",
+   "model": "Reizer Mega",
+   "type": "laser",
+   "bed": [
+    800,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 20000,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w"
+   ],
+   "default_head": "foxalien-20w",
+   "notes": "800×400 mm; S0–S1000.",
+   "source": "https://www.amazon.com/dp/B09DKVF228"
+  },
+  {
+   "id": "foxalien-masuter-4040",
+   "brand": "FoxAlien",
+   "model": "Masuter 4040 (original)",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    380
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://cms.easel.com/partners/machines/foxalien-masuter-4040"
+  },
+  {
+   "id": "foxalien-masuter-pro",
+   "brand": "FoxAlien",
+   "model": "Masuter Pro",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://www.foxalien.com/products/cnc-router-masuter-pro"
+  },
+  {
+   "id": "foxalien-masuter-pro-4080",
+   "brand": "FoxAlien",
+   "model": "Masuter Pro + 4080 extension",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    800
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "Extension doubles the Y axis.",
+   "source": "https://www.foxalien.com/products/extension-kit-4080-for-masuter-pro"
+  },
+  {
+   "id": "foxalien-masuter-3",
+   "brand": "FoxAlien",
+   "model": "Masuter 3",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://cms.easel.com/partners/machines/foxalien-masuter-3"
+  },
+  {
+   "id": "foxalien-masuter-3-4080",
+   "brand": "FoxAlien",
+   "model": "Masuter 3 + 4080 extension",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    800
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://cms.easel.com/partners/machines/foxalien-masuter-3"
+  },
+  {
+   "id": "foxalien-masuter-3s",
+   "brand": "FoxAlien",
+   "model": "Masuter 3S",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://www.foxalien.com/products/cnc-router-masuter-3s-with-8040-extension-bundle-kit"
+  },
+  {
+   "id": "foxalien-masuter-3s-8040",
+   "brand": "FoxAlien",
+   "model": "Masuter 3S + 8040 extension",
+   "type": "cnc+laser",
+   "bed": [
+    800,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "Extension lengthens the X axis.",
+   "source": "https://www.foxalien.com/products/x-axis-extension-kit-8040-for-masuter-3s"
+  },
+  {
+   "id": "foxalien-4040-xe",
+   "brand": "FoxAlien",
+   "model": "4040-XE",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 2000,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://easel.com/partners/machines/foxalien-4040-xe"
+  },
+  {
+   "id": "foxalien-xe-pro",
+   "brand": "FoxAlien",
+   "model": "XE-PRO",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://www.foxalien.com/products/cnc-router-machine-xe-pro"
+  },
+  {
+   "id": "foxalien-xe-pro-8040",
+   "brand": "FoxAlien",
+   "model": "XE-PRO + 8040 extension",
+   "type": "cnc+laser",
+   "bed": [
+    800,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://www.foxalien.com/collections/laser-engraver"
+  },
+  {
+   "id": "foxalien-xe-ultra",
+   "brand": "FoxAlien",
+   "model": "XE-Ultra (8080)",
+   "type": "cnc+laser",
+   "bed": [
+    800,
+    800
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "Advertised as 33×33 in workspace; verify $130/$131.",
+   "source": "https://www.foxalien.com/products/2025-new-cnc-router-machine-xe-ultra"
+  },
+  {
+   "id": "foxalien-vasto",
+   "brand": "FoxAlien",
+   "model": "Vasto",
+   "type": "cnc+laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://foxalien.gorgias.help/en-US/foxalien-buying-guide-%E2%80%93-cnc-machines-over-dollar1000-2898824"
+  },
+  {
+   "id": "foxalien-vasto-xl",
+   "brand": "FoxAlien",
+   "model": "Vasto XL",
+   "type": "cnc+laser",
+   "bed": [
+    600,
+    600
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://www.foxalien.com/products/cnc-router-machine-vasto-xl"
+  },
+  {
+   "id": "foxalien-vasto-xxl",
+   "brand": "FoxAlien",
+   "model": "Vasto XXL",
+   "type": "cnc+laser",
+   "bed": [
+    1000,
+    1000
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://foxalien.gorgias.help/en-US/foxalien-buying-guide-%E2%80%93-cnc-machines-over-dollar1000-2898824"
+  },
+  {
+   "id": "foxalien-cl-6560",
+   "brand": "FoxAlien",
+   "model": "CL-6560",
+   "type": "cnc+laser",
+   "bed": [
+    600,
+    650
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://foxalien.gorgias.help/en-US/foxalien-buying-guide-%E2%80%93-cnc-machines-over-dollar1000-2898824"
+  },
+  {
+   "id": "foxalien-cl-4x4",
+   "brand": "FoxAlien",
+   "model": "CL-4x4",
+   "type": "cnc+laser",
+   "bed": [
+    1220,
+    1220
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://foxalien.gorgias.help/en-US/foxalien-buying-guide-%E2%80%93-cnc-machines-over-dollar1000-2898824"
+  },
+  {
+   "id": "foxalien-wm3020",
+   "brand": "FoxAlien",
+   "model": "WM3020",
+   "type": "cnc+laser",
+   "bed": [
+    290,
+    220
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w",
+    "foxalien-40w-v2",
+    "foxalien-80w",
+    "foxalien-fa-op10w",
+    "foxalien-fa-op20w"
+   ],
+   "default_head": "foxalien-40w-v2",
+   "notes": "",
+   "source": "https://www.foxalien.com/products/foxalien-x-woodmads-cnc-router-wm3020"
+  },
+  {
+   "id": "foxalien-3018-se-v2",
+   "brand": "FoxAlien",
+   "model": "3018-SE V2",
+   "type": "cnc+laser",
+   "bed": [
+    278,
+    157
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "foxalien-20w"
+   ],
+   "default_head": "foxalien-20w",
+   "notes": "",
+   "source": "https://assets.easel.com/partners/machines/foxalien-3018-se-v2"
+  },
+  {
+   "id": "xtool-d1-pro",
+   "brand": "xTool",
+   "model": "D1 Pro",
+   "type": "laser",
+   "bed": [
+    430,
+    390
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 24000,
+   "heads": [
+    "xtool-d1pro-5w",
+    "xtool-d1pro-10w",
+    "xtool-d1pro-20w",
+    "xtool-d1pro-40w"
+   ],
+   "default_head": "xtool-d1pro-10w",
+   "notes": "Use USB serial; xTool's enclosed/galvo machines (S1, M2, F-series) are not GRBL and are not included.",
+   "source": "https://xtool.zendesk.com/hc/en-us/articles/14109952045463-D1-Pro-Product-Introduction"
+  },
+  {
+   "id": "ortur-lm3",
+   "brand": "Ortur",
+   "model": "Laser Master 3",
+   "type": "laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 20000,
+   "heads": [
+    "ortur-lu2-10a",
+    "ortur-lu3-20a"
+   ],
+   "default_head": "ortur-lu2-10a",
+   "notes": "Power range S0–S1000; default 115200 baud.",
+   "source": "https://ortur.net/de/pages/support-olm3"
+  },
+  {
+   "id": "creality-falcon2",
+   "brand": "Creality",
+   "model": "Falcon2",
+   "type": "laser",
+   "bed": [
+    400,
+    415
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": null,
+   "heads": [
+    "falcon2-22w",
+    "falcon2-40w",
+    "falcon2-60w"
+   ],
+   "default_head": "falcon2-22w",
+   "notes": "",
+   "source": "https://ca.crealityfalcon.com/collections"
+  },
+  {
+   "id": "creality-falcon-a1-pro",
+   "brand": "Creality",
+   "model": "Falcon A1 Pro (enclosed)",
+   "type": "laser",
+   "bed": [
+    358,
+    268
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 36000,
+   "heads": [
+    "falcon-a1pro-20w"
+   ],
+   "default_head": "falcon-a1pro-20w",
+   "notes": "",
+   "source": "https://wiki.creality.com/en/laser-engraver/falcon-a1-pro/faq"
+  },
+  {
+   "id": "sculpfun-s30-ultra",
+   "brand": "Sculpfun",
+   "model": "S30 Ultra",
+   "type": "laser",
+   "bed": [
+    600,
+    600
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 24000,
+   "heads": [
+    "s30u-11w",
+    "s30u-22w",
+    "s30u-33w"
+   ],
+   "default_head": "s30u-22w",
+   "notes": "",
+   "source": "https://www.sculpfun.com/products/sculpfun-s30-ultra-11w-laser-engraving-machine"
+  },
+  {
+   "id": "atomstack-a40-pro-v2",
+   "brand": "Atomstack",
+   "model": "A40 Pro V2",
+   "type": "laser",
+   "bed": [
+    385,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 30000,
+   "heads": [
+    "a40pv2"
+   ],
+   "default_head": "a40pv2",
+   "notes": "",
+   "source": "https://atomstack.com/products/atomstack-ace-a40-pro-v2-laser-engraver"
+  },
+  {
+   "id": "twotrees-ts2",
+   "brand": "TwoTrees",
+   "model": "TS2",
+   "type": "laser",
+   "bed": [
+    450,
+    450
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 10000,
+   "heads": [
+    "ts2-10w",
+    "ts2-20w",
+    "ts2-40w"
+   ],
+   "default_head": "ts2-10w",
+   "notes": "MKS DLC32 controller.",
+   "source": "https://www.techradar.com/reviews/two-trees-ts2-laser-engraver"
+  },
+  {
+   "id": "longer-ray5",
+   "brand": "Longer",
+   "model": "Ray5",
+   "type": "laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 10000,
+   "heads": [
+    "ray5-5w",
+    "ray5-10w",
+    "ray5-20w"
+   ],
+   "default_head": "ray5-10w",
+   "notes": "ESP32 (MKS) controller.",
+   "source": "https://www.longer3d.com/pages/machine-comparison"
+  },
+  {
+   "id": "elegoo-phecda",
+   "brand": "Elegoo",
+   "model": "Phecda",
+   "type": "laser",
+   "bed": [
+    400,
+    400
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 25000,
+   "heads": [
+    "phecda-10w",
+    "phecda-20w"
+   ],
+   "default_head": "phecda-10w",
+   "notes": "",
+   "source": "https://elegoo.com/pages/elegoo-phecda-laser-engraver-cutter"
+  },
+  {
+   "id": "snapmaker-ray",
+   "brand": "Snapmaker",
+   "model": "Ray",
+   "type": "laser",
+   "bed": [
+    400,
+    600
+   ],
+   "origin": "front-left",
+   "s_max": 1000,
+   "baud": 115200,
+   "firmware": "GRBL 1.1",
+   "max_speed": 30000,
+   "heads": [
+    "ray-20w",
+    "ray-40w"
+   ],
+   "default_head": "ray-20w",
+   "notes": "Check that your firmware exposes a GRBL serial interface.",
+   "source": "https://shop.snapmaker.com/products/snapmaker-ray-20w-40w-laser-engraver-and-cutter-with-air-assist"
+  }
+ ]
+}
