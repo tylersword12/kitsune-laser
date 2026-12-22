@@ -55,7 +55,8 @@ class GrblBridge(QObject):
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Kitsune Laser")
+        from .. import __version__
+        self.setWindowTitle(f"Kitsune Laser {__version__}")
         self.resize(1560, 980)
         self.settings = AppSettings.load()
         self.layers: list[CutSettings] = default_layers()
@@ -212,6 +213,9 @@ class MainWindow(QMainWindow):
         act(c, "Bed alignment…", self._alignment)
         act(c, "Save camera snapshot…", self._save_snapshot)
         act(c, "Reset camera calibration", self._reset_camera)
+
+        hm = mb.addMenu("&Help")
+        act(hm, "About Kitsune Laser", self._about)
 
         tb = self.addToolBar("Tools"); tb.setObjectName("tools")
         grp = QActionGroup(self); grp.setExclusive(True)
@@ -1227,6 +1231,12 @@ class MainWindow(QMainWindow):
         self.detections = []
         self.scene.detected = []
         self.scene.update()
+
+    def _about(self):
+        from .. import __version__
+        QMessageBox.about(self, "About Kitsune Laser",
+                          f"<b>Kitsune Laser {__version__}</b><br>GRBL laser controller with an advanced camera system."
+                          "<br><br>Settings and logs: ~/.kitsune")
 
     # ================================================================ shutdown
     def closeEvent(self, e):

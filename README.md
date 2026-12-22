@@ -13,7 +13,14 @@ GRBL 1.1 laser.
 
 ---
 
-## Quick start
+## Download (Windows)
+
+Grab **`KitsuneLaser-<version>-windows.exe`** from the
+[Releases page](https://github.com/tylersword12/kitsune-laser/releases/latest) and run it, with no Python needed.
+Windows SmartScreen may warn that the app is unrecognised because it isn't code-signed: choose
+**More info → Run anyway**. If anything goes wrong, details are written to `%USERPROFILE%\.kitsune\crash.log`.
+
+## Run from source
 
 **Windows:** double-click `run_windows.bat` (the first run creates a virtual environment and installs everything).
 **macOS / Linux:** `./run_mac_linux.sh`
@@ -30,6 +37,13 @@ No laser attached? Pick **SIMULATOR** as the port. It's a fake GRBL with real `$
 so you can try every feature, including auto-detect and the settings editor.
 
 Run the tests: `python -m pytest tests`
+
+### Building the Windows exe
+
+Pushing a tag (for example `1.0`) or publishing a GitHub release runs `.github/workflows/release-windows.yml`.
+It runs the tests, builds a single-file exe with PyInstaller, starts that exe in `--selftest` mode,
+and attaches it to the release. To build locally on Windows:
+`pip install -r requirements.txt pyinstaller` then `pyinstaller packaging/kitsune.spec`.
 
 ## First-time setup
 

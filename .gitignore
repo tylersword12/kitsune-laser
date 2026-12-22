@@ -10,3 +10,5 @@ dist/
 *.nc
 .DS_Store
 Thumbs.db
+selftest.log
+dist/

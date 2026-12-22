@@ -26,6 +26,7 @@ Improvements over a typical LightBurn setup:
 from __future__ import annotations
 
 import json
+import sys
 import threading
 import time
 from dataclasses import dataclass, field
@@ -40,10 +41,10 @@ class CameraStream:
     """Background capture thread. `latest()` returns the newest (optionally averaged) BGR frame."""
 
     def __init__(self, index: int = 0, width: int = 1920, height: int = 1080, average: int = 1,
-                 backend: int = cv2.CAP_ANY):
+                 backend: int | None = None):
         self.index, self.width, self.height = index, width, height
         self.average = max(1, average)
-        self.backend = backend
+        self.backend = DEFAULT_BACKEND if backend is None else backend
         self._cap = None
         self._frame = None
         self._acc = None
@@ -105,10 +106,13 @@ class CameraStream:
             return None if self._frame is None else self._frame.copy()
 
 
+DEFAULT_BACKEND = cv2.CAP_DSHOW if sys.platform == "win32" else cv2.CAP_ANY
+
+
 def probe_cameras(max_index: int = 5) -> list[int]:
     found = []
     for i in range(max_index):
-        cap = cv2.VideoCapture(i)
+        cap = cv2.VideoCapture(i, DEFAULT_BACKEND)
         if cap.isOpened():
             found.append(i)
         cap.release()

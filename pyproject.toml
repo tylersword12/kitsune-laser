@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kitsune-laser"
-version = "0.2.0"
+version = "1.0.0"
 description = "LightBurn-style controller for GRBL diode lasers with an advanced camera system"
 readme = "README.md"
 requires-python = ">=3.10"

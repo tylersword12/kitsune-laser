@@ -1,0 +1,70 @@
+name: Windows release
+
+# Runs when a tag is pushed (e.g. 1.0) or a GitHub release is published,
+# builds KitsuneLaser.exe and attaches it to the release for that tag.
+on:
+  push:
+    tags: ["*"]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: windows-release-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+
+      - name: Run tests
+        run: python -m pytest -q tests
+
+      - name: Build exe
+        shell: bash
+        run: |
+          NAME="KitsuneLaser-${GITHUB_REF_NAME//\//-}-windows"
+          [ "$GITHUB_REF_TYPE" = "tag" ] || NAME="KitsuneLaser-dev-windows"
+          echo "EXE_NAME=$NAME" >> "$GITHUB_ENV"
+          KITSUNE_EXE_NAME="$NAME" pyinstaller --noconfirm --clean packaging/kitsune.spec
+          ls -la dist
+
+      - name: Self-test the built exe
+        shell: pwsh
+        run: |
+          $env:QT_QPA_PLATFORM = "offscreen"
+          $p = Start-Process -FilePath "dist\$env:EXE_NAME.exe" -ArgumentList "--selftest" -Wait -PassThru -NoNewWindow
+          if (Test-Path selftest.log) { Get-Content selftest.log }
+          if ($p.ExitCode -ne 0) { Write-Error "Self-test failed ($($p.ExitCode))"; exit 1 }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.EXE_NAME }}
+          path: dist/${{ env.EXE_NAME }}.exe
+
+      - name: Attach to release
+        if: github.ref_type == 'tag'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          TAG="$GITHUB_REF_NAME"
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "Kitsune Laser $TAG" --notes-file RELEASE_NOTES.md
+          gh release upload "$TAG" "dist/$EXE_NAME.exe" --clobber
